@@ -267,3 +267,18 @@ var msg = "Assalamu Alaikum, I want to leave a review for Noor ul Iman Islamic I
 window.open("https://wa.me/923014798314?text=" + encodeURIComponent(msg), "_blank");
 });
 })();
+
+// ---------- MOBILE MENU ----------
+var menuBtn = document.getElementById("menuBtn");
+if (menuBtn) {
+  menuBtn.addEventListener("click", function () {
+    document.querySelector("header nav").classList.toggle("open");
+  });
+  document.querySelectorAll("header nav a").forEach(function (a) {
+    a.addEventListener("click", function () {
+      if (!a.classList.contains("dropbtn")) {
+        document.querySelector("header nav").classList.remove("open");
+      }
+    });
+  });
+}

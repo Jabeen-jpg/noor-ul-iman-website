@@ -195,3 +195,32 @@ footer .fsmall{font-size:12.5px;color:#8aa893}
 @media(max-width:1000px){.founder-note{white-space:normal}}
 /* ---------- COURSE CARDS: anchor offset below sticky header ---------- */
 #courses .card{scroll-margin-top:90px}
+
+.menu-btn{display:none;background:none;border:1.5px solid #e9c767;color:#e9c767;font-size:22px;border-radius:8px;padding:4px 12px;cursor:pointer}
+@media(max-width:900px){
+.menu-btn{display:block}
+header{flex-wrap:wrap}
+nav{display:none;flex-direction:column;align-items:flex-start;width:100%;padding:10px 0 4px}
+nav.open{display:flex}
+nav a,nav .dropdown{display:block;margin:6px 0}
+.dropdown-content{position:static;box-shadow:none;border:none;background:transparent}
+.dropdown-content a{padding:6px 0 6px 14px}
+}
+
+/* ---------- MOBILE FIX ---------- */
+@media(max-width:900px){
+.topbar{font-size:11px;padding:6px 10px;text-align:center}
+.topbar svg{width:13px;height:13px}
+header{padding:10px 14px;gap:8px}
+.logo small{font-size:8px;letter-spacing:2px}
+.logo b{font-size:15px}
+.logo img{height:42px !important}
+header .btn{padding:8px 12px;font-size:12px;white-space:nowrap}
+.inner{padding:36px 16px 48px}
+.bis{font-size:30px}
+h1{font-size:28px}
+p.lead{font-size:14px}
+.ticks{grid-template-columns:1fr 1fr;font-size:12px}
+.arch{padding:34px 18px 20px}
+.wafloat{padding:10px 14px;font-size:12px;right:12px;bottom:12px}
+}
