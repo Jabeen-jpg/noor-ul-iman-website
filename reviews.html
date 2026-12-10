@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Reviews — Noor ul Iman Islamic Institute</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Arial,sans-serif;background:#fdfaf0;color:#123528}
+.topbar{background:#04170f;color:#e9c767;text-align:right;padding:7px 28px;font-size:13px;border-bottom:1px solid #2a4a3a}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 28px;color:#fff;background:#04170f;position:sticky;top:0;z-index:200}
+.logo{display:flex;gap:12px;align-items:center}.logo small{color:#e9c767;letter-spacing:3px;font-size:10px;display:block}.logo b{font-family:Georgia,serif;font-size:20px}
+nav a{color:#eaf5ef;text-decoration:none;margin:0 10px;font-size:14px}
+.btn{display:inline-block;background:linear-gradient(135deg,#f0d47a,#caa233);color:#06231a;padding:11px 22px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:14px}
+.hero{background:linear-gradient(140deg,#0a3d2a,#06231a 65%);color:#fff;padding:56px 28px 64px;text-align:center}
+.hero .wrap{max-width:900px;margin:0 auto}
+.back{display:inline-block;color:#e9c767;text-decoration:none;font-size:14px;margin-bottom:22px}
+.glabel{color:#e9c767;letter-spacing:3.5px;font-size:12px;margin-bottom:12px}
+.hero h1{font-family:Georgia,serif;font-size:42px;line-height:1.2;font-weight:600;margin-bottom:14px}
+.hero h1 em{color:#f0d47a}
+.hero p{color:#d9ecdf;font-size:16.5px;line-height:1.65;max-width:720px;margin:0 auto}
+.wrap{max-width:1180px;margin:0 auto}
+.sec{padding:56px 28px}
+.sec.dark{background:linear-gradient(140deg,#0a3d2a,#06231a 65%);color:#fff}
+.slabel{text-align:center;color:#9a7b1e;letter-spacing:3.5px;font-size:12px;margin-bottom:14px}
+.dark .slabel{color:#e9c767}
+.stitle{font-family:Georgia,serif;text-align:center;font-size:34px;font-weight:600;color:#0a3d2a;margin-bottom:14px}
+.stitle em{color:#caa233}
+.stitle.light{color:#fff}
+.stitle.light em{color:#f0d47a}
+.ssub{text-align:center;color:#5c6b52;max-width:720px;margin:0 auto 36px;line-height:1.6;font-size:15.5px}
+.ssub.light{color:#d9ecdf}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1.5px solid #e9c767;border-radius:16px;padding:24px 22px;box-shadow:0 8px 24px rgba(6,35,26,.07)}
+.card h3{font-family:Georgia,serif;color:#0a3d2a;font-size:20px;margin-bottom:9px}
+.card p{font-size:14.5px;line-height:1.6;color:#44513c}
+.dcard{background:#0d4530;border-color:#caa233}
+.dcard h3{color:#f0d47a}
+.dcard p{color:#d9ecdf}
+.place{border-style:dashed;text-align:center}
+.rev-text{font-family:Georgia,serif;font-style:italic;font-size:16.5px;line-height:1.65;color:#2a2415}
+.rev-name{margin-top:14px;font-size:14px;font-weight:bold;color:#9a7b1e}
+.dcard .rev-text{color:#fdf3cd}
+.dcard .rev-name{color:#e9c767}
+.vidbox{position:relative;height:170px;border-radius:12px;background:radial-gradient(ellipse at 50% 130%,#3a2f14 0%,#171208 55%,#0a0805 100%);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.vidbox .play{width:56px;height:56px;border-radius:50%;background:#e9c767;color:#06231a;font-size:22px;display:flex;align-items:center;justify-content:center;padding-left:4px}
+.imgbox{height:170px;border-radius:12px;background:#fdf6dd;border:1.5px dashed #caa233;display:flex;align-items:center;justify-content:center;margin-bottom:16px;color:#9a7b1e;font-size:14px;text-align:center;padding:0 18px}
+.cta{background:linear-gradient(140deg,#0a3d2a,#06231a 65%);border-radius:18px;padding:36px 28px;text-align:center;color:#fff}
+.cta h2{font-family:Georgia,serif;font-size:28px;margin-bottom:10px;color:#fff}
+.cta h2 em{color:#f0d47a}
+.cta p{color:#d9ecdf;font-size:15.5px;margin-bottom:20px}
+.obtn{display:inline-block;border:1.5px solid #e9c767;color:#fdf3cd;padding:11px 22px;border-radius:30px;text-decoration:none;font-size:14px;margin:4px 8px 4px 0}
+.wbtn{display:inline-block;border:1.5px solid #25D366;color:#c9f5d6;padding:11px 22px;border-radius:30px;text-decoration:none;font-size:14px;margin:4px 0}
+footer{background:#04170f;color:#d9ecdf;text-align:center;padding:36px 28px}
+footer b{font-family:Georgia,serif;font-size:20px;color:#f0d47a;display:block;margin-bottom:8px}
+footer p{font-size:14px;line-height:1.7}
+@media(max-width:900px){.grid{grid-template-columns:1fr}nav{display:none}.hero h1{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="topbar">0301 4798314 &nbsp;&nbsp;|&nbsp;&nbsp; nooruliman.islamic.institute@gmail.com</div>
+<header>
+<div class="logo"><a href="index.html"><img src="logo.png" alt="Noor ul Iman Islamic Institute logo" style="height:58px;width:auto;display:block"></a><div><small>ONLINE QURAN ACADEMY</small><b>Noor ul Iman Islamic Institute</b></div></div>
+<nav>
+<a href="index.html">Home</a><a href="index.html#courses">Courses</a><a href="index.html#fees">Fees</a><a href="index.html#about">About Us</a><a href="index.html#contact">Contact Us</a>
+</nav>
+<a class="btn" href="index.html#book">Book Free Demo Class →</a>
+</header>
+
+<div class="hero"><div class="wrap">
+<a class="back" href="index.html#feedback">← Back to Home</a>
+<div class="glabel">— STUDENT REVIEWS —</div>
+<h1>What Our Students <em>Say About Us</em></h1>
+<p>Real reviews from our own students and parents — in their own words, in their own voices, and on video. A voice cannot be copied — listen and decide yourself.</p>
+<p style="margin-top:22px"><a class="btn" href="index.html#feedback">★ Leave a Review</a></p>
+</div></div>
+
+<!-- ================= WRITTEN REVIEWS ================= -->
+<div class="sec" id="written"><div class="wrap">
+<div class="slabel">— WRITTEN REVIEWS —</div>
+<h2 class="stitle">In Their <em>Own Words</em></h2>
+<p class="ssub">Real feedback from our own students and parents — added here exactly as they sent it.</p>
+<div class="grid">
+<div class="card place"><p class="rev-text">"A student's original written review will appear here, in their own words."</p><p class="rev-name">— Student Name</p></div>
+<div class="card place"><p class="rev-text">"A parent's original written review will appear here, in their own words."</p><p class="rev-name">— Parent Name</p></div>
+<div class="card place"><p class="rev-text">"A student's original written review will appear here, in their own words."</p><p class="rev-name">— Student Name</p></div>
+</div>
+</div></div>
+
+<!-- ================= VOICE REVIEWS ================= -->
+<div class="sec dark" id="voice"><div class="wrap">
+<div class="slabel">— VOICE REVIEWS —</div>
+<h2 class="stitle light">Hear It From Our Students — <em>in Their Own Voice</em></h2>
+<p class="ssub light">These are original voice reviews from real students and parents.</p>
+<div class="grid">
+<div class="card dcard place"><p class="rev-text">"A student's original voice review will play here."</p><p class="rev-name">— Student Name</p></div>
+<div class="card dcard place"><p class="rev-text">"A parent's original voice review will play here."</p><p class="rev-name">— Parent Name</p></div>
+<div class="card dcard place"><p class="rev-text">"A student's original voice review will play here."</p><p class="rev-name">— Student Name</p></div>
+</div>
+</div></div>
+
+<!-- ================= REVIEW VIDEOS ================= -->
+<div class="sec" id="videos"><div class="wrap">
+<div class="slabel">— REVIEW VIDEOS —</div>
+<h2 class="stitle">Watch Our Students <em>Speak Themselves</em></h2>
+<p class="ssub">Video reviews from our own students — watch them speak about their learning.</p>
+<div class="grid">
+<div class="card place"><div class="vidbox"><span class="play">▶</span></div><p>A student's review video will be added here.</p><p class="rev-name">— Student Name</p></div>
+<div class="card place"><div class="vidbox"><span class="play">▶</span></div><p>A student's review video will be added here.</p><p class="rev-name">— Student Name</p></div>
+<div class="card place"><div class="vidbox"><span class="play">▶</span></div><p>A student's review video will be added here.</p><p class="rev-name">— Student Name</p></div>
+</div>
+</div></div>
+
+<!-- ================= REVIEW IMAGES ================= -->
+<div class="sec" id="images" style="padding-top:0"><div class="wrap">
+<div class="slabel">— REVIEW IMAGES —</div>
+<h2 class="stitle">Photos From <em>Our Students</em></h2>
+<p class="ssub">Photos shared by our students and parents with their reviews.</p>
+<div class="grid">
+<div class="card place"><div class="imgbox">A student's photo will be added here.</div><p class="rev-name">— Student Name</p></div>
+<div class="card place"><div class="imgbox">A student's photo will be added here.</div><p class="rev-name">— Student Name</p></div>
+<div class="card place"><div class="imgbox">A student's photo will be added here.</div><p class="rev-name">— Student Name</p></div>
+</div>
+</div></div>
+
+<div class="sec" style="padding-top:0"><div class="wrap">
+<div class="cta">
+<h2>Start with a <em>Free Demo Class</em></h2>
+<p>Meet your teacher in a live demo class — completely free, nothing to pay.</p>
+<a class="btn" href="index.html#book">Book My Free Demo Class →</a>
+<a class="wbtn" href="https://wa.me/923014798314" target="_blank">Chat on WhatsApp</a>
+</div>
+</div></div>
+
+<footer>
+<b>Noor ul Iman Islamic Institute</b>
+<p>Online Quran classes with female teachers for girls, mothers and children — and a Qari for males.<br>WhatsApp: 0301 4798314 &nbsp;|&nbsp; nooruliman.islamic.institute@gmail.com</p>
+</footer>
+</body>
+</html>
