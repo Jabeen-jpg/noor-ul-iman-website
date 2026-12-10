@@ -282,3 +282,16 @@ if (menuBtn) {
     });
   });
 }
+// ---------- COUNTRY CODE — band: chhota (PAK +92), khula: pooray naam ----------
+(function () {
+  var code = document.getElementById("countryCode");
+  if (!code) { return; }
+  var shorts = ["AUS +61", "CAN +1", "FRA +33", "GER +49", "NET +31", "PAK +92", "SAU +966", "UAE +971", "UK +44", "USA +1"];
+  var fulls = ["Australia (+61)", "Canada (+1)", "France (+33)", "Germany (+49)", "Netherlands (+31)", "Pakistan (+92)", "Saudi Arabia (+966)", "United Arab Emirates (+971)", "United Kingdom (+44)", "United States (+1)"];
+  function showShort() { for (var i = 0; i < code.options.length; i++) { code.options[i].text = shorts[i]; } }
+  function showFull() { for (var i = 0; i < code.options.length; i++) { code.options[i].text = fulls[i]; } }
+  code.addEventListener("mousedown", showFull);
+  code.addEventListener("focus", showFull);
+  code.addEventListener("blur", showShort);
+  code.addEventListener("change", showShort);
+})();
