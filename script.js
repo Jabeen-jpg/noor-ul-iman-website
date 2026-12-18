@@ -704,25 +704,29 @@
 
       const rule = PHONE_RULES[codeSel.value] || {};
       const actualCode = rule.code || codeSel.value;
+      const dobParts = dobEl.value.split("-");
+      const dobFormatted =
+        dobParts.length === 3
+          ? `${dobParts[2]}/${dobParts[1]}/${dobParts[0]}`
+          : dobEl.value;
 
-      const payload = new URLSearchParams({
-        Timestamp: new Date().toISOString(),
-        Name: nameEl.value.trim(),
-        Email: emailEl.value.trim(),
-        "Who Wants to Learn": whoEl.value,
-        Country: countryEl.value,
-        "Country Code": actualCode,
-        Phone: phoneInput.value.trim(),
-        "Date of Birth": dobEl.value,
-        Course: courseEl.value,
-      });
+      const payload = {
+        name: nameEl.value.trim(),
+        email: emailEl.value.trim(),
+        learner: whoEl.value,
+        country: countryEl.value,
+        code: actualCode,
+        phone: phoneInput.value.trim(),
+        dob: dobFormatted,
+        course: courseEl.value,
+      };
 
       try {
         await fetch(GOOGLE_SHEET_URL, {
           method: "POST",
           mode: "no-cors",
-          headers: { "Content-Type": "application/x-www-form-urlencoded" },
-          body: payload.toString(),
+          headers: { "Content-Type": "text/plain" },
+          body: JSON.stringify(payload),
         });
 
         form.reset();
